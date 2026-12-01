@@ -1,5 +1,7 @@
 # Throttle Paddle
 
+[![3D model of the throttle paddle](images/throttle-paddle-3d.png)](https://claude.ai/artifact/M2abZmhTX5bF4JSK4ufabN)
+
 > **Start here → [Interactive 3D model and build guide](https://claude.ai/artifact/M2abZmhTX5bF4JSK4ufabN)**
 >
 > Click **Next step** to watch it go together part by part, tick **Cut in half** to see inside, and drag **Pull** to see what moves. The **Parts** and **Numbers** tabs have the full parts list and key dimensions.
@@ -106,18 +108,3 @@ cad/
 third_party/
   adafruit_6357/ AS5600 board model (MIT, Adafruit Industries)
 ```
-
-### Changing the design
-
-Every dimension is a named parameter at the top of `cad/paddle.py` (pivot position, travel, preload, bearing fit, magnet gap...).
-
-```
-pip install -r cad/requirements.txt
-python cad/paddle.py
-```
-
-It writes new STL/STEP files to `cad/build/` and prints an interference check (part overlaps, stop contact, spring contact, magnet gap).
-
-## Credits
-
-AS5600 board model from [Adafruit CAD Parts](https://github.com/adafruit/Adafruit_CAD_Parts), MIT licence, see [`third_party/adafruit_6357/LICENSE`](third_party/adafruit_6357/LICENSE). Model built with [build123d](https://github.com/gumyr/build123d).
